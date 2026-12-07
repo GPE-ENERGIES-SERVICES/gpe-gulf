@@ -5,7 +5,7 @@ import Image from 'next/image'
 import { useLanguage } from '@/context/LanguageContext'
 
 const SOCIAL_LINKS = {
-  linkedin: 'https://www.linkedin.com/company/gpe-energies-services-algerie/',
+  linkedin: 'https://www.linkedin.com/company/gpe-gulf/',
 }
 
 export default function Footer() {
@@ -49,14 +49,14 @@ export default function Footer() {
             <div className="flex items-center gap-3 mb-4">
               <Image
                 src="/images/logo.png"
-                alt="GPE Énergies"
+                alt="GPE Gulf"
                 width={200}
                 height={60}
                 className="h-12 w-auto"
               />
               <div>
                 <div className="text-sm font-bold text-white">
-                  GPE Énergies & Services
+                  GPE Gulf Energy Solutions
                 </div>
               </div>
             </div>
@@ -134,19 +134,19 @@ export default function Footer() {
 
             <ul className="space-y-3 text-sm">
               <li>
-                <a href="tel:+213549480097" className="text-white hover:text-[#a3e635] transition-colors" dir="ltr">
-                  +213 549 48 00 97
+                <a href="tel:+33760401342" className="text-white hover:text-[#a3e635] transition-colors" dir="ltr">
+                  +33 7 60 40 13 42
                 </a>
               </li>
 
               <li>
-                <a href="mailto:contact@gpealgerie.com" className="text-white hover:text-[#a3e635] transition-colors" dir="ltr">
-                  contact@gpealgerie.com
+                <a href="mailto:contact@gpe-gulf.com" className="text-white hover:text-[#a3e635] transition-colors" dir="ltr">
+                  contact@gpe-gulf.com
                 </a>
               </li>
 
               <li className="text-white/80">
-                Chemin Sidi Yahia, Résidence Coloris, <br />Bir Mourad Raïs 16005, Alger
+                King Fahd District, <br />Riyadh, Arabie Saoudite
               </li>
             </ul>
 
@@ -162,7 +162,7 @@ export default function Footer() {
         {/* Bottom */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-xs text-white/70" dir="ltr">
-            © {new Date().getFullYear()} GPE Énergies & Services. {t('footer.copyright')}
+            © {new Date().getFullYear()} GPE Gulf Energy Solutions. {t('footer.copyright')}
           </p>
 
           <div className="flex flex-wrap gap-x-6 gap-y-2">

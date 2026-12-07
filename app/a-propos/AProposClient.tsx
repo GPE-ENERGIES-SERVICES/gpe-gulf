@@ -38,7 +38,7 @@ export default function AProposClient() {
         <div className="absolute inset-0">
           <Image
             src="/images/kawkab2.jpeg"
-            alt="GPE Énergies & Services"
+            alt="GPE Gulf Energy Solutions"
             fill
             priority
             className="object-cover object-[center_40%]"
@@ -81,7 +81,7 @@ export default function AProposClient() {
           >
             <span className="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-[#c6ff00] bg-white/5 border border-white/10 px-3 py-1.5 rounded-full mb-6">
               <span className="w-1.5 h-1.5 rounded-full bg-[#c6ff00]" />
-              GPE Énergies & Services
+              GPE Gulf Energy Solutions
             </span>
 
             <h1 className="heading-display text-5xl md:text-7xl text-white leading-tight">
@@ -319,10 +319,10 @@ export default function AProposClient() {
                 </svg>
               </Link>
               <a
-                href="tel:+213549480097"
+                href="tel:+33760401342"
                 className="inline-flex items-center justify-center gap-2 text-white/80 font-medium px-8 py-4 rounded-full border border-white/20 hover:border-[#a3e635]/50 hover:text-[#a3e635] transition-colors duration-200"
               >
-                <span dir="ltr">+213 549 48 00 97</span>
+                <span dir="ltr">+33 7 60 40 13 42</span>
               </a>
             </div>
           </motion.div>

@@ -84,8 +84,8 @@ export default function ContactSection() {
                     </svg>
                   ),
                   label: t('contact.info.phone'),
-                  value: <span dir="ltr">+213 549 48 00 97</span>,
-                  href: 'tel:+213549480097',
+                  value: <span dir="ltr">+33 7 60 40 13 42</span>,
+                  href: 'tel:+33760401342',
                 },
                 {
                   icon: (
@@ -95,8 +95,8 @@ export default function ContactSection() {
                     </svg>
                   ),
                   label: t('contact.info.email'),
-                  value: <span dir="ltr">contact@gpealgerie.com</span>,
-                  href: 'mailto:contact@gpealgerie.com',
+                  value: <span dir="ltr">contact@gpe-gulf.com</span>,
+                  href: 'mailto:contact@gpe-gulf.com',
                 },
                 {
                   icon: (
@@ -106,8 +106,8 @@ export default function ContactSection() {
                     </svg>
                   ),
                   label: t('contact.info.address'),
-                  value: <span dir="ltr">Chemin Sidi Yahia, Résidence Coloris, Bir Mourad Raïs 16005, Alger</span>,
-                  href: 'https://www.google.com/maps/search/R%C3%A9sidence+Coloris+Chemin+Sidi+Yahia+Bir+Mourad+Ra%C3%AFs+Alger',
+                  value: <span dir="ltr">King Fahd District, Riyadh, Arabie Saoudite</span>,
+                  href: 'https://www.google.com/maps/search/?api=1&query=King+Fahd+District+Riyadh+Saudi+Arabia',
                 },
               ].map((item, idx) => (
                 <a

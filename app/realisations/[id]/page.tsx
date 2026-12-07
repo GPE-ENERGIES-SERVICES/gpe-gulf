@@ -15,7 +15,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const project = getProjectById(params.id)
   if (!project) return { title: 'Projet introuvable' }
   return {
-    title: `${project.title} — GPE Énergies & Services`,
+    title: `${project.title} — GPE Gulf Energy Solutions`,
     description: project.description.fr,
   }
 }

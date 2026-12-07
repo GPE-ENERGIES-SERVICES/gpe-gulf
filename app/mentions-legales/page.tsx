@@ -2,8 +2,8 @@ import type { Metadata } from 'next'
 import LegalLayout from '@/components/LegalLayout'
 
 export const metadata: Metadata = {
-  title: 'Mentions légales — GPE Énergies & Services',
-  description: "Mentions légales du site GPE Énergies & Services.",
+  title: 'Mentions légales — GPE Gulf Energy Solutions',
+  description: "Mentions légales du site GPE Gulf Energy Solutions.",
 }
 
 export default function MentionsLegales() {
@@ -11,17 +11,17 @@ export default function MentionsLegales() {
     <LegalLayout title="Mentions légales" lastUpdated="Avril 2026">
       <h2>Éditeur du site</h2>
       <p>
-        <strong>GPE Énergies &amp; Services</strong>
+        <strong>GPE Gulf Energy Solutions</strong>
         <br />
-        Chemin Sidi Yahia, Résidence Coloris, Bir Mourad Raïs 16005, Alger, Algérie
+        King Fahd District, Riyadh, Arabie Saoudite
         <br />
-        Téléphone : +213 549 48 00 97
+        Téléphone : +33 7 60 40 13 42
         <br />
-        Email : contact@gpealgerie.com
+        Email : contact@gpe-gulf.com
       </p>
 
       <h2>Directeur de la publication</h2>
-      <p>Le directeur de la publication est le représentant légal de GPE Énergies &amp; Services.</p>
+      <p>Le directeur de la publication est le représentant légal de GPE Gulf Energy Solutions.</p>
 
       <h2>Hébergement</h2>
       <p>
@@ -31,14 +31,14 @@ export default function MentionsLegales() {
       <h2>Propriété intellectuelle</h2>
       <p>
         L’ensemble des contenus présents sur ce site (textes, images, logos, vidéos, graphismes)
-        est la propriété exclusive de GPE Énergies &amp; Services ou de ses partenaires.
+        est la propriété exclusive de GPE Gulf Energy Solutions ou de ses partenaires.
         Toute reproduction, représentation, modification ou exploitation, totale ou partielle,
         sans autorisation écrite préalable est strictement interdite.
       </p>
 
       <h2>Responsabilité</h2>
       <p>
-        Les informations diffusées sur ce site sont fournies à titre indicatif. GPE Énergies &amp; Services
+        Les informations diffusées sur ce site sont fournies à titre indicatif. GPE Gulf Energy Solutions
         s’efforce de garantir l’exactitude et la mise à jour de ces informations, sans pour autant
         en garantir l’exhaustivité.
       </p>

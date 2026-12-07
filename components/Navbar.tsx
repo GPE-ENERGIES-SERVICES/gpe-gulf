@@ -58,7 +58,7 @@ export default function Navbar() {
               <Link href="/" className="flex items-center flex-none">
                 <Image
                   src="/images/logo0.png"
-                  alt="GPE Énergies"
+                  alt="GPE Gulf"
                   width={655}
                   height={381}
                   className="h-20 w-auto max-w-none sm:h-18 lg:h-28 xl:h-40 2xl:h-44"
@@ -102,11 +102,11 @@ export default function Navbar() {
 
               <span className="hidden xl:block h-4 w-px bg-neutral-200" />
               <a
-                href="tel:+213549480097"
+                href="tel:+33760401342"
                 className="hidden xl:block text-[13px] font-medium text-[#2e5240]/70 hover:text-[#a3e635] transition-colors whitespace-nowrap"
                 dir="ltr"
               >
-                +213 549 48 00 97
+                +33 7 60 40 13 42
               </a>
 
               <span className="h-4 w-px bg-neutral-200" />
@@ -176,11 +176,11 @@ export default function Navbar() {
                 </Link>
 
                 <a
-                  href="tel:+213549480097"
+                  href="tel:+33760401342"
                   className="flex items-center justify-center text-sm font-medium text-[#2e5240] px-5 py-3.5 rounded-full border border-neutral-200"
                   dir="ltr"
                 >
-                  +213 549 48 00 97
+                  +33 7 60 40 13 42
                 </a>
 
                 <div className="flex justify-center pt-2">

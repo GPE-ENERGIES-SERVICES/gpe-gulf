@@ -1,4 +1,4 @@
-# GPE Énergies & Services — Website
+# GPE Gulf Energy Solutions — Website
 
 Premium corporate website built with Next.js 14, Tailwind CSS, and Framer Motion.
 

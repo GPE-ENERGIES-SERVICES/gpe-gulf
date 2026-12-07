@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LegalLayout from '@/components/LegalLayout'
 
 export const metadata: Metadata = {
-  title: 'Politique de confidentialité — GPE Énergies & Services',
+  title: 'Politique de confidentialité — GPE Gulf Energy Solutions',
   description: 'Politique de confidentialité et traitement des données personnelles.',
 }
 
@@ -10,7 +10,7 @@ export default function PolitiqueConfidentialite() {
   return (
     <LegalLayout title="Politique de confidentialité" lastUpdated="Avril 2026">
       <p>
-        Cette politique décrit la manière dont GPE Énergies &amp; Services collecte, utilise
+        Cette politique décrit la manière dont GPE Gulf Energy Solutions collecte, utilise
         et protège les données personnelles transmises via ce site.
       </p>
 

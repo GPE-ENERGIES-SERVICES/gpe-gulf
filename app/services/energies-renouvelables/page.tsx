@@ -4,9 +4,9 @@ import { notFound } from 'next/navigation'
 import EnergiesRenouvelablesClient from './EnergiesRenouvelablesClient'
 
 export const metadata: Metadata = {
-  title: 'Énergies Renouvelables — GPE Énergies & Services',
+  title: 'Énergies Renouvelables — GPE Gulf Energy Solutions',
   description:
-    'Installations photovoltaïques sur toiture, ombrières et centrales au sol. GPE Énergies & Services, certifié RGE QualiPV, déploie des solutions solaires pour particuliers, entreprises et collectivités.',
+    'Installations photovoltaïques sur toiture, ombrières et centrales au sol. GPE Gulf Energy Solutions, certifié RGE QualiPV, déploie des solutions solaires pour particuliers, entreprises et collectivités.',
 }
 
 export default function EnergiesRenouvelablesPage() {

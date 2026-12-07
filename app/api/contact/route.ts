@@ -79,7 +79,7 @@ export async function POST(req: NextRequest) {
         CONTACT_TO: !!process.env.CONTACT_TO,
       })
       return NextResponse.json(
-        { error: 'Service email indisponible. Écrivez-nous à contact@gpealgerie.com' },
+        { error: 'Service email indisponible. Écrivez-nous à contact@gpe-gulf.com' },
         { status: 503 }
       )
     }

@@ -40,7 +40,7 @@ function sanitize(s: string) {
   return s.replace(/[\r\n\t]/g, ' ').trim().slice(0, 80)
 }
 
-const FROM = () => `"GPE Energies et Services" <${process.env.SMTP_USER}>`
+const FROM = () => `"GPE Gulf Energy Solutions" <${process.env.SMTP_USER}>`
 const TO   = () => process.env.CONTACT_TO || process.env.SMTP_USER!
 
 export async function sendContactEmail(
@@ -60,7 +60,7 @@ export async function sendContactEmail(
     (p.company ? `Societe : ${p.company}\n`   : '') +
     (p.service ? `Service : ${p.service}\n`   : '') +
     `\nMessage :\n${p.message}\n\n` +
-    `--\nEnvoye depuis le site GPE Algerie.`
+    `--\nEnvoye depuis le site GPE Gulf.`
 
   console.log('[mailer] sendContactEmail → envoi vers', TO())
   await transport.sendMail({ from: FROM(), to: TO(), replyTo: p.email, subject, text })
@@ -76,18 +76,18 @@ export async function sendConfirmationEmail(
 
   const text =
     `Bonjour,\n\n` +
-    `Nous vous remercions pour votre prise de contact avec GPE Energies & Services.\n\n` +
+    `Nous vous remercions pour votre prise de contact avec GPE Gulf Energy Solutions.\n\n` +
     `Votre demande a bien ete recue.\n\n` +
     `Notre equipe reviendra vers vous dans les meilleurs delais.\n\n` +
     `Cordialement,\n` +
-    `GPE Energies & Services\n` +
-    `contact@gpealgerie.com`
+    `GPE Gulf Energy Solutions\n` +
+    `contact@gpe-gulf.com`
 
   console.log('[mailer] sendConfirmationEmail → envoi vers', p.email)
   await transport.sendMail({
     from:    FROM(),
     to:      p.email,
-    subject: 'Confirmation de votre demande - GPE Energies et Services',
+    subject: 'Confirmation de votre demande - GPE Gulf Energy Solutions',
     text,
   })
   console.log('[mailer] sendConfirmationEmail OK')

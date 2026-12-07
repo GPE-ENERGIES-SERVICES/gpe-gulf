@@ -34,15 +34,15 @@ export default function ContactPageClient() {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle')
 
   const officeLocation: MapLocation = {
-    id: 'alger',
-    city: 'Bir Mourad Raïs',
-    country: 'Algérie',
-    flag: '🇩🇿',
-    address: 'Chemin Sidi Yahia, Résidence Coloris, Bir Mourad Raïs 16005, Alger',
-    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=P2QX%2B983+Hydra+Algeria',
-    phone: '+213 549 48 00 97',
+    id: 'riyadh',
+    city: 'Riyadh',
+    country: 'Arabie Saoudite',
+    flag: '🇸🇦',
+    address: 'King Fahd District, Riyadh, Arabie Saoudite',
+    mapsUrl: 'https://www.google.com/maps/search/?api=1&query=King+Fahd+District+Riyadh+Saudi+Arabia',
+    phone: '+33 7 60 40 13 42',
     role: t('map.role.head'),
-    coords: [36.7478, 3.0362],
+    coords: [24.7136, 46.6753],
   }
   const { register, handleSubmit, reset, formState: { errors } } = useForm<FormData>()
 
@@ -74,8 +74,8 @@ export default function ContactPageClient() {
         </svg>
       ),
       labelKey: 'contact.info.phone',
-      value: '+213 549 48 00 97',
-      href: 'tel:+213549480097',
+      value: '+33 7 60 40 13 42',
+      href: 'tel:+33760401342',
     },
     {
       icon: (
@@ -85,8 +85,8 @@ export default function ContactPageClient() {
         </svg>
       ),
       labelKey: 'contact.info.email',
-      value: 'contact@gpealgerie.com',
-      href: 'mailto:contact@gpealgerie.com',
+      value: 'contact@gpe-gulf.com',
+      href: 'mailto:contact@gpe-gulf.com',
     },
     {
       icon: (
@@ -96,7 +96,7 @@ export default function ContactPageClient() {
         </svg>
       ),
       labelKey: 'contact.info.address',
-      value: 'Chemin Sidi Yahia, Résidence Coloris, Bir Mourad Raïs 16005, Alger',
+      value: 'King Fahd District, Riyadh, Arabie Saoudite',
       href: '',
     },
   ]

@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import LegalLayout from '@/components/LegalLayout'
 
 export const metadata: Metadata = {
-  title: 'CGV — GPE Énergies & Services',
+  title: 'CGV — GPE Gulf Energy Solutions',
   description: 'Conditions générales de vente.',
 }
 
@@ -10,7 +10,7 @@ export default function CGV() {
   return (
     <LegalLayout title="Conditions générales de vente" lastUpdated="Avril 2026">
       <p>
-        Les présentes CGV régissent les relations contractuelles entre GPE Énergies &amp; Services
+        Les présentes CGV régissent les relations contractuelles entre GPE Gulf Energy Solutions
         et ses clients dans le cadre de la fourniture de prestations d’installation électrique,
         d’énergies renouvelables, de CVC, de VRD et de bureau d’études.
       </p>

@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const service = getServiceBySlug(params.slug)
   if (!service) return { title: 'Service introuvable' }
   return {
-    title: `${tFR(service.title)} — GPE Énergies & Services`,
+    title: `${tFR(service.title)} — GPE Gulf Energy Solutions`,
     description: tFR(service.shortDesc),
   }
 }

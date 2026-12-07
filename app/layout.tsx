@@ -24,16 +24,16 @@ const ibmPlexArabic = IBM_Plex_Sans_Arabic({
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'http://localhost:3000'),
   title: {
-    default: 'GPE Énergies & Services — Installations électriques & Énergies renouvelables',
-    template: '%s — GPE Énergies & Services',
+    default: 'GPE Gulf Energy Solutions — Installations électriques & Énergies renouvelables',
+    template: '%s — GPE Gulf Energy Solutions',
   },
   description:
-    "GPE Énergies & Services, expert en installations électriques, énergies renouvelables, CVC, VRD et bureau d'études. Solutions sur mesure pour professionnels et collectivités.",
+    "GPE Gulf Energy Solutions, expert en installations électriques, énergies renouvelables, CVC, VRD et bureau d'études. Solutions sur mesure pour professionnels et collectivités.",
   keywords: ['électricité', 'énergies renouvelables', 'photovoltaïque', 'CVC', 'VRD', "bureau d'études", 'IRVE'],
   openGraph: {
     type: 'website',
     locale: 'fr_FR',
-    title: 'GPE Énergies & Services',
+    title: 'GPE Gulf Energy Solutions',
     description: "Installations électriques, énergies renouvelables et solutions CVC pour professionnels.",
   },
   icons: {
