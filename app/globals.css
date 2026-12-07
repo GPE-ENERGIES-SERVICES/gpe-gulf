@@ -1,0 +1,137 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand: #2e5240;
+  --brand-dark: #13241e;
+  --accent-lime: #5a9474;
+  --accent-lime-light: #9ec7b1;
+  --accent-yellow: #a3e635;
+  --accent-yellow-dark: #84cc16;
+  --bg-white: #ffffff;
+  --bg-light: #F5F5F5;
+  --text-dark: #1a2e22;
+  --transition-std: 200ms ease-in-out;
+  --shadow-green: 0 4px 24px rgba(46,82,64,0.10);
+  --shadow-green-hover: 0 8px 32px rgba(163,230,53,0.15);
+  --radius-card: 1rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Arabic mode — force IBM Plex Sans Arabic on every element, including
+   those that Tailwind would otherwise override with font-sans (Outfit). */
+html[lang="ar"],
+html[lang="ar"] body,
+html[lang="ar"] * {
+  font-family: var(--font-arabic), sans-serif;
+}
+
+/* Numbers, emails, phone numbers, URLs: keep LTR rendering so they
+   are never reversed by the RTL document flow. */
+html[dir="rtl"] [dir="ltr"] {
+  unicode-bidi: embed;
+}
+
+html[dir="rtl"] .heading-display {
+  letter-spacing: 0;
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f5f5f5;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d4;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a3a3a3;
+}
+
+/* Selection */
+::selection {
+  background-color: #a3e635;
+  color: #1a2e22;
+}
+
+/* Marquee animation */
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 35s linear infinite;
+}
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+.animate-marquee-slow {
+  animation: marquee 130s linear infinite;
+}
+.animate-marquee-slow:hover {
+  animation-play-state: paused;
+}
+
+@layer components {
+  .section-padding {
+    @apply px-6 md:px-10 lg:px-16 xl:px-20;
+  }
+
+  .container-max {
+    @apply max-w-[1600px] mx-auto;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center gap-2 bg-brand-400 text-white px-7 py-3.5 rounded-full text-sm font-semibold
+           hover:bg-[#a3e635] hover:text-[#1a2e22] active:bg-brand-600 transition-all duration-200
+           shadow-md hover:shadow-lg hover:shadow-[#a3e635]/20;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center gap-2 bg-white text-neutral-950 px-7 py-3.5 rounded-full text-sm font-semibold
+           border border-neutral-200 hover:border-[#a3e635] hover:text-[#2e5240]
+           transition-all duration-200 shadow-sm hover:shadow-md;
+  }
+
+  .heading-display {
+    @apply font-sans font-bold tracking-tight;
+  }
+
+  .label-tag {
+    @apply inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-widest text-brand-500
+           bg-brand-50 border border-brand-100 px-3 py-1.5 rounded-full;
+  }
+
+  .card-hover {
+    @apply hover:-translate-y-1 hover:shadow-xl hover:shadow-brand-400/10 hover:border-[#a3e635]/30
+           transition-all duration-300 ease-in-out;
+  }
+
+  .legal-prose h2 {
+    @apply font-sans text-xl md:text-2xl text-neutral-950 font-semibold mt-10 mb-3 tracking-tight;
+  }
+  .legal-prose p {
+    @apply text-neutral-500 leading-relaxed;
+  }
+  .legal-prose a {
+    @apply text-brand-400 hover:text-brand-500 underline-offset-2 hover:underline;
+  }
+  .legal-prose strong {
+    @apply text-neutral-950 font-semibold;
+  }
+}html, body {
+  position: relative;
+  z-index: 0;
+}
