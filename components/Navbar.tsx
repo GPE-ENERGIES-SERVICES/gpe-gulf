@@ -59,9 +59,9 @@ export default function Navbar() {
                 <Image
                   src="/images/logo0.png"
                   alt="GPE Gulf"
-                  width={655}
-                  height={381}
-                  className="h-20 w-auto max-w-none sm:h-18 lg:h-28 xl:h-40 2xl:h-44"
+                  width={1255}
+                  height={395}
+                  className="h-12 w-auto max-w-none sm:h-14 xl:h-16"
                   priority
                 />
               </Link>

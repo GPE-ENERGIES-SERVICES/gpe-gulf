@@ -50,9 +50,9 @@ export default function Footer() {
               <Image
                 src="/images/logo.png"
                 alt="GPE Gulf"
-                width={200}
-                height={60}
-                className="h-12 w-auto"
+                width={502}
+                height={501}
+                className="h-14 w-auto"
               />
               <div>
                 <div className="text-sm font-bold text-white">
